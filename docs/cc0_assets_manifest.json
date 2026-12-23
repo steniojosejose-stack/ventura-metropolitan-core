@@ -1,0 +1,582 @@
+{
+  "polyhaven_textures": [
+    {
+      "source": "Poly Haven",
+      "id": "asphalt_02",
+      "license": "CC0 1.0",
+      "files": [
+        "asphalt_02_Diffuse_2k.jpg",
+        "asphalt_02_nor_gl_2k.jpg",
+        "asphalt_02_Rough_2k.jpg",
+        "asphalt_02_AO_2k.jpg",
+        "asphalt_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "asphalt_01",
+      "license": "CC0 1.0",
+      "files": [
+        "asphalt_01_Diffuse_2k.jpg",
+        "asphalt_01_nor_gl_2k.jpg",
+        "asphalt_01_Rough_2k.jpg",
+        "asphalt_01_AO_2k.jpg",
+        "asphalt_01_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "asphalt_04",
+      "license": "CC0 1.0",
+      "files": [
+        "asphalt_04_Diffuse_2k.jpg",
+        "asphalt_04_nor_gl_2k.jpg",
+        "asphalt_04_Rough_2k.jpg",
+        "asphalt_04_AO_2k.jpg",
+        "asphalt_04_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "asphalt_track",
+      "license": "CC0 1.0",
+      "files": [
+        "asphalt_track_Diffuse_2k.jpg",
+        "asphalt_track_nor_gl_2k.jpg",
+        "asphalt_track_Rough_2k.jpg",
+        "asphalt_track_AO_2k.jpg",
+        "asphalt_track_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "asphalt_pit_lane",
+      "license": "CC0 1.0",
+      "files": [
+        "asphalt_pit_lane_Diffuse_2k.jpg",
+        "asphalt_pit_lane_nor_gl_2k.jpg",
+        "asphalt_pit_lane_Rough_2k.jpg",
+        "asphalt_pit_lane_AO_2k.jpg",
+        "asphalt_pit_lane_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "concrete_floor_worn_001",
+      "license": "CC0 1.0",
+      "files": [
+        "concrete_floor_worn_001_Diffuse_2k.jpg",
+        "concrete_floor_worn_001_nor_gl_2k.jpg",
+        "concrete_floor_worn_001_Rough_2k.jpg",
+        "concrete_floor_worn_001_AO_2k.jpg",
+        "concrete_floor_worn_001_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "concrete_floor_02",
+      "license": "CC0 1.0",
+      "files": [
+        "concrete_floor_02_Diffuse_2k.jpg",
+        "concrete_floor_02_nor_gl_2k.jpg",
+        "concrete_floor_02_Rough_2k.jpg",
+        "concrete_floor_02_AO_2k.jpg",
+        "concrete_floor_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "concrete_layers_02",
+      "license": "CC0 1.0",
+      "files": [
+        "concrete_layers_02_Diffuse_2k.jpg",
+        "concrete_layers_02_nor_gl_2k.jpg",
+        "concrete_layers_02_Rough_2k.jpg",
+        "concrete_layers_02_AO_2k.jpg",
+        "concrete_layers_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "cracked_concrete_wall",
+      "license": "CC0 1.0",
+      "files": [
+        "cracked_concrete_wall_Diffuse_2k.jpg",
+        "cracked_concrete_wall_nor_gl_2k.jpg",
+        "cracked_concrete_wall_Rough_2k.jpg",
+        "cracked_concrete_wall_AO_2k.jpg",
+        "cracked_concrete_wall_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "pavement_02",
+      "license": "CC0 1.0",
+      "files": [
+        "pavement_02_Diffuse_2k.jpg",
+        "pavement_02_nor_gl_2k.jpg",
+        "pavement_02_Rough_2k.jpg",
+        "pavement_02_AO_2k.jpg",
+        "pavement_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "pavement_03",
+      "license": "CC0 1.0",
+      "files": [
+        "pavement_03_Diffuse_2k.jpg",
+        "pavement_03_nor_gl_2k.jpg",
+        "pavement_03_Rough_2k.jpg",
+        "pavement_03_AO_2k.jpg",
+        "pavement_03_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "cobblestone_floor_04",
+      "license": "CC0 1.0",
+      "files": [
+        "cobblestone_floor_04_Diffuse_2k.jpg",
+        "cobblestone_floor_04_nor_gl_2k.jpg",
+        "cobblestone_floor_04_Rough_2k.jpg",
+        "cobblestone_floor_04_AO_2k.jpg",
+        "cobblestone_floor_04_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "concrete_tile_facade",
+      "license": "CC0 1.0",
+      "files": [
+        "concrete_tile_facade_Diffuse_2k.jpg",
+        "concrete_tile_facade_nor_gl_2k.jpg",
+        "concrete_tile_facade_Rough_2k.jpg",
+        "concrete_tile_facade_AO_2k.jpg",
+        "concrete_tile_facade_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "exterior_wall_cladding_03",
+      "license": "CC0 1.0",
+      "files": [
+        "exterior_wall_cladding_03_Diffuse_2k.jpg",
+        "exterior_wall_cladding_03_nor_gl_2k.jpg",
+        "exterior_wall_cladding_03_Rough_2k.jpg",
+        "exterior_wall_cladding_03_AO_2k.jpg",
+        "exterior_wall_cladding_03_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "rectangular_facade_tiles",
+      "license": "CC0 1.0",
+      "files": [
+        "rectangular_facade_tiles_Diffuse_2k.jpg",
+        "rectangular_facade_tiles_nor_gl_2k.jpg",
+        "rectangular_facade_tiles_Rough_2k.jpg",
+        "rectangular_facade_tiles_AO_2k.jpg",
+        "rectangular_facade_tiles_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "red_brick_03",
+      "license": "CC0 1.0",
+      "files": [
+        "red_brick_03_Diffuse_2k.jpg",
+        "red_brick_03_nor_gl_2k.jpg",
+        "red_brick_03_Rough_2k.jpg",
+        "red_brick_03_AO_2k.jpg",
+        "red_brick_03_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "factory_wall",
+      "license": "CC0 1.0",
+      "files": [
+        "factory_wall_Diffuse_2k.jpg",
+        "factory_wall_nor_gl_2k.jpg",
+        "factory_wall_Rough_2k.jpg",
+        "factory_wall_AO_2k.jpg",
+        "factory_wall_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "corrugated_iron",
+      "license": "CC0 1.0",
+      "files": [
+        "corrugated_iron_Diffuse_2k.jpg",
+        "corrugated_iron_nor_gl_2k.jpg",
+        "corrugated_iron_Rough_2k.jpg",
+        "corrugated_iron_AO_2k.jpg",
+        "corrugated_iron_Metal_2k.jpg",
+        "corrugated_iron_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "corrugated_iron_02",
+      "license": "CC0 1.0",
+      "files": [
+        "corrugated_iron_02_Diffuse_2k.jpg",
+        "corrugated_iron_02_nor_gl_2k.jpg",
+        "corrugated_iron_02_Rough_2k.jpg",
+        "corrugated_iron_02_AO_2k.jpg",
+        "corrugated_iron_02_Metal_2k.jpg",
+        "corrugated_iron_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "metal_plate",
+      "license": "CC0 1.0",
+      "files": [
+        "metal_plate_Diffuse_2k.jpg",
+        "metal_plate_nor_gl_2k.jpg",
+        "metal_plate_Rough_2k.jpg",
+        "metal_plate_AO_2k.jpg",
+        "metal_plate_Metal_2k.jpg",
+        "metal_plate_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "rusty_metal_02",
+      "license": "CC0 1.0",
+      "files": [
+        "rusty_metal_02_Diffuse_2k.jpg",
+        "rusty_metal_02_nor_gl_2k.jpg",
+        "rusty_metal_02_Rough_2k.jpg",
+        "rusty_metal_02_AO_2k.jpg",
+        "rusty_metal_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "grey_roof_01",
+      "license": "CC0 1.0",
+      "files": [
+        "grey_roof_01_Diffuse_2k.jpg",
+        "grey_roof_01_nor_gl_2k.jpg",
+        "grey_roof_01_Rough_2k.jpg",
+        "grey_roof_01_AO_2k.jpg",
+        "grey_roof_01_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "rock_face_03",
+      "license": "CC0 1.0",
+      "files": [
+        "rock_face_03_Diffuse_2k.jpg",
+        "rock_face_03_nor_gl_2k.jpg",
+        "rock_face_03_Rough_2k.jpg",
+        "rock_face_03_AO_2k.jpg",
+        "rock_face_03_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "coast_sand_rocks_02",
+      "license": "CC0 1.0",
+      "files": [
+        "coast_sand_rocks_02_Diffuse_2k.jpg",
+        "coast_sand_rocks_02_nor_gl_2k.jpg",
+        "coast_sand_rocks_02_Rough_2k.jpg",
+        "coast_sand_rocks_02_AO_2k.jpg",
+        "coast_sand_rocks_02_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "leafy_grass",
+      "license": "CC0 1.0",
+      "files": [
+        "leafy_grass_Diffuse_2k.jpg",
+        "leafy_grass_nor_gl_2k.jpg",
+        "leafy_grass_Rough_2k.jpg",
+        "leafy_grass_AO_2k.jpg",
+        "leafy_grass_Displacement_2k.jpg"
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "id": "aerial_grass_rock",
+      "license": "CC0 1.0",
+      "files": [
+        "aerial_grass_rock_Diffuse_2k.jpg",
+        "aerial_grass_rock_nor_gl_2k.jpg",
+        "aerial_grass_rock_Rough_2k.jpg",
+        "aerial_grass_rock_AO_2k.jpg",
+        "aerial_grass_rock_Displacement_2k.jpg"
+      ]
+    }
+  ],
+  "polyhaven_hdris": [
+    {
+      "source": "Poly Haven",
+      "id": "dikhololo_night",
+      "license": "CC0 1.0",
+      "file": "dikhololo_night_2k.hdr"
+    },
+    {
+      "source": "Poly Haven",
+      "id": "satara_night",
+      "license": "CC0 1.0",
+      "file": "satara_night_2k.hdr"
+    },
+    {
+      "source": "Poly Haven",
+      "id": "kloppenheim_02",
+      "license": "CC0 1.0",
+      "file": "kloppenheim_02_2k.hdr"
+    },
+    {
+      "source": "Poly Haven",
+      "id": "the_sky_is_on_fire",
+      "license": "CC0 1.0",
+      "file": "the_sky_is_on_fire_2k.hdr"
+    },
+    {
+      "source": "Poly Haven",
+      "id": "spruit_sunrise",
+      "license": "CC0 1.0",
+      "file": "spruit_sunrise_2k.hdr"
+    },
+    {
+      "source": "Poly Haven",
+      "id": "canary_wharf",
+      "license": "CC0 1.0",
+      "file": "canary_wharf_2k.hdr"
+    }
+  ],
+  "polyhaven_models": [
+    {
+      "source": "Poly Haven",
+      "id": "jacaranda_tree",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/jacaranda_tree/jacaranda_tree_1k.gltf",
+      "files_count": 11
+    },
+    {
+      "source": "Poly Haven",
+      "id": "tree_small_02",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/tree_small_02/tree_small_02_1k.gltf",
+      "files_count": 11
+    },
+    {
+      "source": "Poly Haven",
+      "id": "island_tree_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/island_tree_01/island_tree_01_1k.gltf",
+      "files_count": 11
+    },
+    {
+      "source": "Poly Haven",
+      "id": "pine_tree_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/pine_tree_01/pine_tree_01_1k.gltf",
+      "files_count": 14
+    },
+    {
+      "source": "Poly Haven",
+      "id": "fir_tree_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/fir_tree_01/fir_tree_01_1k.gltf",
+      "files_count": 14
+    },
+    {
+      "source": "Poly Haven",
+      "id": "fern_02",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/fern_02/fern_02_1k.gltf",
+      "files_count": 5
+    },
+    {
+      "source": "Poly Haven",
+      "id": "boulder_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/boulder_01/boulder_01_1k.gltf",
+      "files_count": 5
+    },
+    {
+      "source": "Poly Haven",
+      "id": "power_box_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/power_box_01/power_box_01_1k.gltf",
+      "files_count": 5
+    },
+    {
+      "source": "Poly Haven",
+      "id": "Barrel_01",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/Barrel_01/Barrel_01_1k.gltf",
+      "files_count": 5
+    },
+    {
+      "source": "Poly Haven",
+      "id": "covered_car",
+      "license": "CC0 1.0",
+      "gltf": "/home/antigravity/ventura_metropolitan/assets/models_cc0/covered_car/covered_car_1k.gltf",
+      "files_count": 5
+    }
+  ],
+  "ambientcg_materials": [
+    {
+      "source": "AmbientCG",
+      "id": "Asphalt033",
+      "license": "CC0 1.0",
+      "files": [
+        "Asphalt033_2K-JPG_AmbientOcclusion.jpg",
+        "Asphalt033_2K-JPG_Color.jpg",
+        "Asphalt033_2K-JPG_NormalGL.jpg",
+        "Asphalt033_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Asphalt031",
+      "license": "CC0 1.0",
+      "files": [
+        "Asphalt031_2K-JPG_AmbientOcclusion.jpg",
+        "Asphalt031_2K-JPG_Color.jpg",
+        "Asphalt031_2K-JPG_NormalGL.jpg",
+        "Asphalt031_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Road012A",
+      "license": "CC0 1.0",
+      "files": [
+        "Road012A_2K-JPG_AmbientOcclusion.jpg",
+        "Road012A_2K-JPG_Color.jpg",
+        "Road012A_2K-JPG_NormalGL.jpg",
+        "Road012A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Road007",
+      "license": "CC0 1.0",
+      "files": [
+        "Road007_2K-JPG_Color.jpg",
+        "Road007_2K-JPG_NormalGL.jpg",
+        "Road007_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Concrete049",
+      "license": "CC0 1.0",
+      "files": [
+        "Concrete049_2K-JPG_AmbientOcclusion.jpg",
+        "Concrete049_2K-JPG_Color.jpg",
+        "Concrete049_2K-JPG_NormalGL.jpg",
+        "Concrete049_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Concrete034",
+      "license": "CC0 1.0",
+      "files": [
+        "Concrete034_2K-JPG_Color.jpg",
+        "Concrete034_2K-JPG_NormalGL.jpg",
+        "Concrete034_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Facade021A",
+      "license": "CC0 1.0",
+      "files": [
+        "Facade021A_2K-JPG_AmbientOcclusion.jpg",
+        "Facade021A_2K-JPG_Color.jpg",
+        "Facade021A_2K-JPG_Emission.jpg",
+        "Facade021A_2K-JPG_Metalness.jpg",
+        "Facade021A_2K-JPG_NormalGL.jpg",
+        "Facade021A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Facade022A",
+      "license": "CC0 1.0",
+      "files": [
+        "Facade022A_2K-JPG_AmbientOcclusion.jpg",
+        "Facade022A_2K-JPG_Color.jpg",
+        "Facade022A_2K-JPG_Emission.jpg",
+        "Facade022A_2K-JPG_Metalness.jpg",
+        "Facade022A_2K-JPG_NormalGL.jpg",
+        "Facade022A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Facade023A",
+      "license": "CC0 1.0",
+      "files": [
+        "Facade023A_2K-JPG_AmbientOcclusion.jpg",
+        "Facade023A_2K-JPG_Color.jpg",
+        "Facade023A_2K-JPG_Emission.jpg",
+        "Facade023A_2K-JPG_Metalness.jpg",
+        "Facade023A_2K-JPG_NormalGL.jpg",
+        "Facade023A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Facade024A",
+      "license": "CC0 1.0",
+      "files": [
+        "Facade024A_2K-JPG_AmbientOcclusion.jpg",
+        "Facade024A_2K-JPG_Color.jpg",
+        "Facade024A_2K-JPG_Emission.jpg",
+        "Facade024A_2K-JPG_Metalness.jpg",
+        "Facade024A_2K-JPG_NormalGL.jpg",
+        "Facade024A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Bricks108A",
+      "license": "CC0 1.0",
+      "files": [
+        "Bricks108A_2K-JPG_AmbientOcclusion.jpg",
+        "Bricks108A_2K-JPG_Color.jpg",
+        "Bricks108A_2K-JPG_NormalGL.jpg",
+        "Bricks108A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "Metal049A",
+      "license": "CC0 1.0",
+      "files": [
+        "Metal049A_2K-JPG_Color.jpg",
+        "Metal049A_2K-JPG_Metalness.jpg",
+        "Metal049A_2K-JPG_NormalGL.jpg",
+        "Metal049A_2K-JPG_Roughness.jpg"
+      ]
+    },
+    {
+      "source": "AmbientCG",
+      "id": "CorrugatedSteel009",
+      "license": "CC0 1.0",
+      "files": [
+        "CorrugatedSteel009_2K-JPG_AmbientOcclusion.jpg",
+        "CorrugatedSteel009_2K-JPG_Color.jpg",
+        "CorrugatedSteel009_2K-JPG_Metalness.jpg",
+        "CorrugatedSteel009_2K-JPG_NormalGL.jpg",
+        "CorrugatedSteel009_2K-JPG_Roughness.jpg"
+      ]
+    }
+  ],
+  "errors": []
+}

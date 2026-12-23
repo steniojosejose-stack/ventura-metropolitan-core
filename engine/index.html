@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VENTURA METROPOLITAN — AUTOMOBILISTICA 1 (39×39 km Streaming Engine)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #050914; color: #e8f1ff; font-family: system-ui, -apple-system, sans-serif; overflow: hidden; }
+    #hud {
+      position: fixed; top: 14px; left: 14px; z-index: 10; width: 320px;
+      background: rgba(8, 14, 28, 0.84); backdrop-filter: blur(10px);
+      border: 1px solid rgba(0, 229, 255, 0.28); border-radius: 12px; padding: 14px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.55);
+    }
+    h1 { font-size: 14px; letter-spacing: 0.08em; color: #00e5ff; margin-bottom: 4px; }
+    .sub { font-size: 11px; color: #9eb3d4; margin-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 10px; }
+    button {
+      background: rgba(20, 34, 62, 0.9); color: #e8f1ff; border: 1px solid rgba(0, 229, 255, 0.3);
+      border-radius: 7px; padding: 6px 8px; font-size: 11px; cursor: pointer; transition: 0.15s;
+    }
+    button:hover { background: rgba(0, 229, 255, 0.22); border-color: #00e5ff; }
+    #stats { font-family: ui-monospace, monospace; font-size: 11px; color: #8ff5d4; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <h1>VENTURA METROPOLITAN — AUTO 1</h1>
+    <div class="sub">39 km × 39 km • 121 Módulos GLB • Streaming Assíncrono</div>
+    <div class="grid">
+      <button onclick="tp(-5600, 65, 250)">Ventura Downtown</button>
+      <button onclick="tp(-700, 78, 2280)">Ventura Bay Bridge</button>
+      <button onclick="tp(-6180, 38, -360)">Estação Trem Elevado</button>
+      <button onclick="tp(-9550, 32, 3960)">Car Meet Plaza</button>
+      <button onclick="tp(4500, 75, 1100)">Pacific Heights</button>
+      <button onclick="tp(2400, 75, 6100)">Porto & Guindastes</button>
+      <button onclick="tp(-14250, 180, -14100)">Mountain Tunnels</button>
+      <button onclick="tp(-14100, 48, 10200)">Aeroporto Ventura</button>
+    </div>
+    <div class="grid">
+      <button onclick="setWeather('ventura_night')">Noite Ventura</button>
+      <button onclick="setWeather('rain')">Chuva Neon</button>
+      <button onclick="setWeather('sunset')">Pôr do Sol</button>
+      <button onclick="setWeather('dawn')">Amanhecer</button>
+    </div>
+    <div id="stats">Inicializando manifesto 39×39 km...</div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { VenturaWorldStreamer } from './VenturaWorldStreamer.js';
+    import { ElevatedTrainController } from './ElevatedTrainController.js';
+    import { VenturaAtmosphere } from './VenturaAtmosphere.js';
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.18;
+    document.body.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(58, window.innerWidth / window.innerHeight, 0.5, 18000);
+    camera.position.set(-5950, 85, 850);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.target.set(-5550, 40, -250);
+    controls.enableDamping = true;
+
+    const atmosphere = new VenturaAtmosphere(THREE, scene, renderer);
+    atmosphere.attachLights();
+    atmosphere.applyPreset('ventura_night');
+
+    let trainCtrl = null;
+    const streamer = new VenturaWorldStreamer({
+      scene,
+      gltfLoader: new GLTFLoader(),
+      manifestUrl: '../world_manifest.json',
+      loadRadiusMeters: 5200,
+      unloadRadiusMeters: 7800,
+      onTrainRootReady: (gltf) => {
+        trainCtrl = new ElevatedTrainController(THREE, gltf, { speedMultiplier: 2.0 });
+      },
+    });
+
+    await streamer.init();
+    streamer.update(camera.position.x, camera.position.z);
+
+    window.tp = (x, y, z) => {
+      camera.position.set(x, y, z);
+      controls.target.set(x + 240, y - 22, z - 240);
+      streamer.update(x, z);
+    };
+    window.setWeather = (p) => atmosphere.applyPreset(p);
+
+    const clock = new THREE.Clock();
+    let streamAccum = 0;
+    const statsEl = document.getElementById('stats');
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = Math.min(clock.getDelta(), 0.1);
+      controls.update();
+      if (trainCtrl) trainCtrl.update(dt);
+      streamAccum += dt;
+      if (streamAccum > 0.4) {
+        streamAccum = 0;
+        streamer.update(camera.position.x, camera.position.z);
+        const st = streamer.getStats();
+        statsEl.innerHTML =
+          `Pos: (${camera.position.x.toFixed(0)}m, ${camera.position.y.toFixed(0)}m, ${camera.position.z.toFixed(0)}m)<br>` +
+          `Carregados: ${st.loadedCount} módulos (em fila: ${st.loadingCount})<br>` +
+          `Ativo GPU: ${(st.loadedTriangles / 1e6).toFixed(2)}M tris (${st.loadedMB} MB)<br>` +
+          `Clima: ${atmosphere.currentPreset}`;
+      }
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  </script>
+</body>
+</html>
